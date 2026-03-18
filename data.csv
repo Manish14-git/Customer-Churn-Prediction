@@ -1,0 +1,11 @@
+customerID,gender,SeniorCitizen,tenure,MonthlyCharges,TotalCharges,Contract,Churn
+0001,Male,0,12,29.85,358.2,Month-to-month,No
+0002,Female,1,24,56.95,1366.8,One year,No
+0003,Female,0,2,53.85,108.15,Month-to-month,Yes
+0004,Male,0,45,42.30,1903.5,Two year,No
+0005,Female,1,5,70.70,353.5,Month-to-month,Yes
+0006,Male,0,8,99.65,797.2,Month-to-month,Yes
+0007,Female,0,60,89.10,5346.0,Two year,No
+0008,Male,1,10,29.75,297.5,One year,No
+0009,Female,0,1,85.55,85.55,Month-to-month,Yes
+0010,Male,0,72,105.65,7611.0,Two year,No
